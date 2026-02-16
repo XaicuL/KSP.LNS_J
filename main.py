@@ -1,25 +1,36 @@
-import krpc
-from Vehicles import N1SJ, N2SJ
-from Missions.launch_to_orbit import run_launch
+"""
+LNS_J — GNC Flight Dashboard
+Professional GNC Flight Dashboard Interface
+"""
+
+import sys
+from PyQt6.QtWidgets import QApplication
+from PyQt6.QtGui import QFont
+
+from Dashboard.telemetry_thread import TelemetryThread
+from Dashboard.main_window import MainWindow
+
 
 def main():
-    try:
-        # 1. kRPC 서버 연결
-        print("kRPC 서버에 연결 중...")
-        conn = krpc.connect(name='LNS_J_Automation')
-        
-        # 2. 로켓 선택 (N1S-J 또는 N2S-J)
-        # 상황에 맞게 로켓 객체 생성
-        rocket = N1SJ(conn)
-        print(f"선택된 로켓: {rocket.name}")
-        
-        # 3. 미션 실행
-        run_launch(rocket, target_altitude=100000)
-        
-    except ConnectionRefusedError:
-        print("오류: kRPC 서버가 실행 중이지 않습니다. KSP에서 서버를 켜주세요.")
-    except Exception as e:
-        print(f"오류 발생: {e}")
+    app = QApplication(sys.argv)
+
+    # Set global application font
+    font = QFont("Menlo", 11)
+    font.setStyleHint(QFont.StyleHint.Monospace)
+    app.setFont(font)
+
+    # Initialize telemetry thread (connects to kRPC in background)
+    tm_thread = TelemetryThread()
+
+    # Create and show the main dashboard window
+    window = MainWindow(tm_thread)
+    window.showMaximized()
+
+    # Start telemetry polling
+    tm_thread.start()
+
+    sys.exit(app.exec())
+
 
 if __name__ == "__main__":
     main()
