@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/
+vendor/
+tools/
+multiplayer/
+examples/c/*.o
+examples/c/status
+examples/cpp/status
+examples/c/control_test
+examples/cpp/control_test
