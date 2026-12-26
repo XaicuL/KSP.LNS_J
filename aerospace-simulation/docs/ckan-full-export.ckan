@@ -1,0 +1,114 @@
+{
+    "spec_version": "v1.6",
+    "identifier": "installed-custom",
+    "name": "installed-custom",
+    "abstract": "A list of modules installed on the custom KSP instance",
+    "author": "jeonhyunjun",
+    "version": "2026.12.25.05.51.05",
+    "ksp_version_min": "1.8",
+    "ksp_version_max": "1.12",
+    "license": "unknown",
+    "depends": [
+        {
+            "name": "KSPBurst"
+        },
+        {
+            "name": "RealFuels"
+        },
+        {
+            "name": "RP-1"
+        },
+        {
+            "name": "RealAntennas"
+        },
+        {
+            "name": "RSSTextures8192"
+        },
+        {
+            "name": "ROCapsules"
+        },
+        {
+            "name": "ROEngines"
+        },
+        {
+            "name": "ROSolar"
+        },
+        {
+            "name": "ROTanks"
+        },
+        {
+            "name": "RSSVE-LR"
+        },
+        {
+            "name": "TestFlight"
+        },
+        {
+            "name": "RP-1-ExpressInstall"
+        },
+        {
+            "name": "RP-1-ExpressInstall-Graphics-Medium"
+        },
+        {
+            "name": "VABOrganizer"
+        },
+        {
+            "name": "EditorExtensionsRedux"
+        },
+        {
+            "name": "FerramAerospaceResearchContinued"
+        },
+        {
+            "name": "FMRSContinued"
+        },
+        {
+            "name": "FlyByWireSASMode"
+        },
+        {
+            "name": "KerbalAlarmClock"
+        },
+        {
+            "name": "KerbalFoundriesContinued"
+        },
+        {
+            "name": "kRPC"
+        },
+        {
+            "name": "LunarTransferPlanner"
+        },
+        {
+            "name": "PersistentRotationUpgraded"
+        },
+        {
+            "name": "ROLoadingImages"
+        },
+        {
+            "name": "Shaddy"
+        },
+        {
+            "name": "StarshipExpansionProject"
+        },
+        {
+            "name": "StarshipLaunchExpansion"
+        },
+        {
+            "name": "StockAlarmClockDisabler"
+        },
+        {
+            "name": "JanitorsCloset"
+        },
+        {
+            "name": "Trajectories"
+        },
+        {
+            "name": "TransferWindowPlannerFork"
+        },
+        {
+            "name": "TriggerAu-Flags"
+        },
+        {
+            "name": "VABOrganizer-RP-1"
+        }
+    ],
+    "release_date": "2026-12-26T02:51:05.318001+09:00",
+    "kind": "metapackage"
+}
